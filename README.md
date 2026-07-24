@@ -40,7 +40,6 @@ The dashboard provides multiple healthcare insights including:
 - Correlation Heatmaps
 
 Interactive charts are built using Plotly.
-
 ---
 
 ## 🩺 Disease Prediction
